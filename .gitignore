@@ -1,0 +1,12 @@
+build/
+*.o
+*.a
+*.so
+*.exe
+http_server
+.DS_Store
+*.swp
+*.swo
+*~
+core
+*.log

@@ -1,0 +1,30 @@
+============================================
+    NetLib HTTP Server - 纯文本测试文件
+============================================
+
+服务器信息:
+  名称:    NetLib HTTP Server
+  版本:    1.0.0
+  语言:    C++11
+  协议:    HTTP/1.1
+
+技术特性:
+  - epoll (LT 模式)  + 非阻塞 IO
+  - Reactor 主从模型
+  - one loop per thread 多线程架构
+  - timerfd 定时器管理
+  - 双缓冲异步日志
+  - 状态机 HTTP/1.1 解析
+  - sendfile 零拷贝
+
+路由:
+  GET  /              -> 返回 index.html
+  GET  /css/style.css -> 返回样式表
+  GET  /js/app.js     -> 返回 JavaScript
+  GET  /api/data.json -> 返回 JSON 数据
+  GET  /test.txt      -> 返回本文件
+  HEAD /*             -> 只返回响应头
+  GET  /*             -> 静态文件查找，404 如果不存在
+
+============================================
+    EOF

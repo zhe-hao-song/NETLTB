@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<server>
+    <name>NetLib HTTP Server</name>
+    <version>1.0.0</version>
+    <language>C++11</language>
+    <features>
+        <feature>epoll (LT)</feature>
+        <feature>Reactor</feature>
+        <feature>MultiThread</feature>
+        <feature>AsyncLog</feature>
+    </features>
+</server>

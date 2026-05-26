@@ -1,0 +1,30 @@
+{
+  "server": "NetLib HTTP Server",
+  "version": "1.0.0",
+  "language": "C++11",
+  "features": [
+    "epoll (LT模式)",
+    "非阻塞IO",
+    "Reactor 主从模式",
+    "多线程 (one loop per thread)",
+    "timerfd 定时器",
+    "异步日志 (双缓冲)",
+    "HTTP/1.1 状态机解析",
+    "静态文件服务",
+    "零拷贝 sendfile"
+  ],
+  "performance": {
+    "concurrency": "多线程事件循环",
+    "io_model": "epoll (水平触发)",
+    "keep_alive": true,
+    "pipeline": false
+  },
+  "endpoints": {
+    "/": "首页 (index.html)",
+    "/css/style.css": "样式表",
+    "/js/app.js": "JavaScript",
+    "/api/data.json": "JSON 数据",
+    "/test.txt": "纯文本",
+    "/images/": "图片静态资源"
+  }
+}
